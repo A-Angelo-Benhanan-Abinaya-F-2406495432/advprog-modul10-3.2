@@ -1,0 +1,54 @@
+# Rust
+/target
+Cargo.lock
+
+# WASM build output
+/pkg
+/dist
+
+# Node modules
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# IntelliJ / RustRover
+.idea/
+
+# Environment files
+.env
+.env.local
+
+# Generated wasm-pack files
+*.wasm
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage
+/coverage
+
+# Cache
+.cache/
+
+# Webpack cache
+.webpack/
+
+# Trunk (if later using trunk)
+.trunk/
+
+# Rust analyzer
+rust-project.json
+
+# Misc
+*.bak
+*.swp
